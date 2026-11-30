@@ -1,34 +1,31 @@
 <div align="center">
 
-### 🌐 Tilni tanlang / Choose language
+[![O'zbekcha](https://img.shields.io/badge/Tilni_tanlang-O'zbekcha-1eb53a?style=for-the-badge)](README.md)
+[![English](https://img.shields.io/badge/Choose_language-English-c0392b?style=for-the-badge)](README.en.md)
 
-[![O'zbekcha](https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%BF-O'zbekcha-1eb53a?style=for-the-badge)](README.md)
-[![English](https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7-English-c0392b?style=for-the-badge)](README.en.md)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7f0000,50:c0392b,100:0b6623&height=240&section=header&text=%F0%9F%8E%84%20Merry%20Christmas!%20%F0%9F%8E%81&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Yusufkhon%20Akhmatov%20%E2%80%A2%20Developer%20%E2%80%A2%20Designer&descSize=18&descAlignY=62" alt="header" />
+<img src="assets/header.svg" width="100%" alt="Yusufkhon Akhmatov" />
 
 <a href="https://github.com/Yusufxonpro">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2ECC71&center=true&vCenter=true&width=650&lines=%E2%9D%84%EF%B8%8F+Hello!+I'm+Yusufkhon;%F0%9F%8E%85+I+build+programs;%F0%9F%8E%84+I+build+websites;%F0%9F%8E%81+I+craft+ingenious+designs;%E2%9B%84+Happy+New+Year!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=4ADE80&center=true&vCenter=true&width=650&lines=Hello,+I'm+Yusufkhon;I+build+programs;I+build+websites;I+craft+ingenious+designs" alt="Typing SVG" />
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=Yusufxonpro&label=Profile+views&color=c0392b&style=for-the-badge" alt="views" />
 
 </div>
 
-<p align="center">❄️ 🎄 ❄️ 🎁 ❄️ ⛄ ❄️ 🎅 ❄️ 🔔 ❄️ 🎄 ❄️</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🎅 About Me
+## About Me
 
-> 📍 Born in **Jizzakh**
-> 💼 Professionally engaged in creating **excellent programs, websites and ingenious designs**
-> 🌱 Always learning new technologies and trying them out in projects
-> 🎁 Wishing everyone luck and great new projects this holiday season!
+> Born in Jizzakh
+> Professionally engaged in creating excellent programs, websites and ingenious designs
+> Always learning new technologies and trying them out in projects
 
-<p align="center">❄️ 🎄 ❄️ 🎁 ❄️ ⛄ ❄️ 🎅 ❄️ 🔔 ❄️ 🎄 ❄️</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🔔 Socials
+## Socials
 
 <div align="center">
 
@@ -38,24 +35,17 @@
 
 </div>
 
-<p align="center">❄️ 🎄 ❄️ 🎁 ❄️ ⛄ ❄️ 🎅 ❄️ 🔔 ❄️ 🎄 ❄️</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🎄 Tech Stack
+## Tech Stack
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=py,lua,html,css,js,java,nodejs,nextjs,fastapi,webpack&perline=10" alt="languages and frameworks" />
-<br/>
-<img src="https://skillicons.dev/icons?i=firebase,gcp,netlify,vercel,figma,github&perline=10" alt="tools and cloud" />
-<br/><br/>
-<img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white" alt="Web3.js" />
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" />
-
+<img src="assets/tech.svg" width="100%" alt="Tech stack" />
 </div>
 
-<p align="center">❄️ 🎄 ❄️ 🎁 ❄️ ⛄ ❄️ 🎅 ❄️ 🔔 ❄️ 🎄 ❄️</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## 🎁 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -72,12 +62,12 @@
 
 </div>
 
-<p align="center">❄️ 🎄 ❄️ 🎁 ❄️ ⛄ ❄️ 🎅 ❄️ 🔔 ❄️ 🎄 ❄️</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <div align="center">
 
-### ⭐ If you like my projects, don't forget to leave a star! ⭐
+**If you like my projects, don't forget to leave a star!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b6623,50:c0392b,100:7f0000&height=110&section=footer" alt="footer" />
+<img src="assets/footer.svg" width="100%" alt="" />
 
 </div>

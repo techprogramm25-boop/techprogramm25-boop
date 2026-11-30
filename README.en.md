@@ -17,11 +17,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## About Me
-
-> Born in Jizzakh
-> Professionally engaged in creating excellent programs, websites and ingenious designs
-> Always learning new technologies and trying them out in projects
+<img src="assets/about_en.svg" width="100%" alt="About me" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 

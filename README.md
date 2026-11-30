@@ -6,26 +6,22 @@
 <img src="assets/header.svg" width="100%" alt="Yusufkhon Akhmatov" />
 
 <a href="https://github.com/Yusufxonpro">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=4ADE80&center=true&vCenter=true&width=650&lines=Hello,+I'm+Yusufkhon;I+build+programs;I+build+websites;I+craft+ingenious+designs" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=4ADE80&center=true&vCenter=true&width=650&lines=Salom,+men+Yusufxon;Dasturlar+yarataman;Veb-saytlar+quraman;Noyob+dizaynlar+chizaman" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Yusufxonpro&label=Profile+views&color=c0392b&style=for-the-badge" alt="views" />
+<img src="https://komarev.com/ghpvc/?username=Yusufxonpro&label=Profil+ko%27rishlari&color=c0392b&style=for-the-badge" alt="views" />
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## About Me
-
-> Born in Jizzakh
-> Professionally engaged in creating excellent programs, websites and ingenious designs
-> Always learning new technologies and trying them out in projects
+<img src="assets/about_uz.svg" width="100%" alt="Men haqimda" />
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Socials
+## Ijtimoiy tarmoqlar
 
 <div align="center">
 
@@ -37,7 +33,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## Tech Stack
+## Texnologiyalar
 
 <div align="center">
 <img src="assets/tech.svg" width="100%" alt="Tech stack" />
@@ -45,7 +41,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
-## GitHub Stats
+## GitHub statistikasi
 
 <div align="center">
 
@@ -66,7 +62,7 @@
 
 <div align="center">
 
-**If you like my projects, don't forget to leave a star!**
+**Loyihalarim yoqsa, yulduzcha qo'yishni unutmang!**
 
 <img src="assets/footer.svg" width="100%" alt="" />
 

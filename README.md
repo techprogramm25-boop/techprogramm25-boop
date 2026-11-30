@@ -1,18 +1,20 @@
-# 💫 About Me:
-My name is Yusufkhon Akhmatov . I <br>was born in Jizzakh. I am professionally <br>engaged in creating excellent programs, <br>websites and ingenious designs.
+<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Yusufkhon%20Akhmatov&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Web%20Creator%20%E2%80%A2%20Designer&descSize=18&descAlignY=60" alt="header" /> <a href="https://github.com/Yusufxonpro"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Salom!+Men+Yusufxon+%F0%9F%91%8B;Dasturlar+yarataman+%F0%9F%92%BB;Veb-saytlar+quraman+%F0%9F%8C%90;Ajoyib+dizaynlar+chizaman+%F0%9F%8E%A8" alt="Typing SVG" /> </a> <br/> <img src="https://komarev.com/ghpvc/?username=Yusufxonpro&label=Profil+ko%27rishlari&color=7c3aed&style=for-the-badge" alt="views" /> </div>
+🚀 Men haqimda
 
+📍 Jizzaxda tug'ilganman 💼 Professional darajada dasturlar, veb-saytlar va noyob dizaynlar yarataman 🌱 Doimo yangi texnologiyalarni o'rganaman va loyihalarda sinab ko'raman
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@yusufxonpro) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@yusufxonpro) 
+📬 Ijtimoiy tarmoqlar
+<div align="center">
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=techprogramm25-boop&theme=gruvbox_light&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=techprogramm25-boop&theme=gruvbox_light&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=techprogramm25-boop&theme=gruvbox_light&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="https://youtube.com/@YOUR_CHANNEL"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a> <a href="https://github.com/Yusufxonpro"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
----
-[![](https://komarev.com/ghpvc/?username=techprogramm25-boop&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
+🛠 Texnologiyalar
+<div align="center"> <img src="https://skillicons.dev/icons?i=py,lua,html,css,js,java,nodejs,nextjs,fastapi,webpack&perline=10" alt="languages and frameworks" /> <br/> <img src="https://skillicons.dev/icons?i=firebase,gcp,netlify,vercel,figma,github&perline=10" alt="tools and cloud" /> <br/><br/> <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white" alt="Web3.js" /> <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" alt="Canva" /> </div>
+📊 GitHub statistikasi
+<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=Yusufxonpro&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" alt="stats" /> <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yusufxonpro&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="top langs" /> <br/> <img src="https://streak-stats.demolab.com?user=Yusufxonpro&theme=tokyonight&hide_border=true" alt="streak" /> <br/> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yusufxonpro&theme=tokyo-night&hide_border=true&area=true" alt="activity graph" /> </div>
+<div align="center">
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+⭐ Loyihalarim yoqsa, yulduzcha qo'yishni unutmang!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" alt="footer" /> </div>
